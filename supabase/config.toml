@@ -1,0 +1,10 @@
+project_id = "zhfjuobxwcgvgregaokr"
+
+[functions.route-standard]
+verify_jwt = false
+
+[functions.route-diversified]
+verify_jwt = false
+
+[functions.route-insights]
+verify_jwt = false
